@@ -4,3 +4,6 @@ Fortunately, an Arduino is simply an ATMega chip with a little circuitry around 
 
 To route various signals onto the breadboard, I constructed a [veroboard 20 pin connector](veroboard-20-pin-connector). To pull measurements off the breadboard, I constructed a [veroboard SMA connector](veroboard-SMA-connector).
 
+The assembled breadboard:
+[...](images/breadboard-notduino-assembled.png)
+[....](https://raw.githubusercontent.com/wiki/microcontroller/cwl-projects/images/breadboard-notduino-assembled.png)
