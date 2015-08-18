@@ -2,7 +2,7 @@ The goal of this project is to replicate the CWL Notduino target on a breadboard
 
 Fortunately, an Arduino is simply an ATMega chip with a little circuitry around it. We can therefore achieve the same effect on a breadboard with not too much effort. From there, it's only a small step to building custom target breadboards for other chips.
 
-To route various signals onto the breadboard, I constructed a [veroboard 20 pin connector](veroboard-20-pin-connector). To pull measurements off the breadboard, I constructed a [veroboard SMA connector](veroboard-SMA-connector).
+To route various signals onto the breadboard, I constructed a [veroboard 20 pin connector](veroboard-20-pin-connector). To pull measurements off the breadboard, I constructed a [veroboard SMA connector](veroboard-SMA-connector). In each case, I could just as easily have used simple M-F jumper cables, but it's much more convenient to have a custom connector.
 
 With those in hand, and the [pinout](http://jobs.arduinoexperts.com/wp-content/uploads/2013/03/atmega328w.png) from the ATMega328P, and the pinout for the ChipWhisperer's [20 pin IO connector](http://www.newae.com/sidechannel/cwdocs/hwcapturerev2.html#i-o-connections).
 
